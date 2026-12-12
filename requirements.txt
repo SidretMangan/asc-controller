@@ -1,0 +1,5 @@
+PyJWT[crypto]
+cryptography
+requests
+pycountry
+python-dotenv
